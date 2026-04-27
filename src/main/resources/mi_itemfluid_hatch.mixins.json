@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "icu.kudikan.mi_itemfluid_hatch.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "HatchFlagsMixin",
+    "RegisterHatchesEventJSMixin"
+  ],
+  "client": [
+    "MachineBakedModelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

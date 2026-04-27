@@ -1,0 +1,14 @@
+{
+  "block.modern_industrialization.advanced_item_fluid_input_hatch": "进阶输入总成仓",
+  "block.modern_industrialization.advanced_item_fluid_output_hatch": "进阶输出总成仓",
+  "block.modern_industrialization.bronze_item_fluid_input_hatch": "青铜输入总成仓",
+  "block.modern_industrialization.bronze_item_fluid_output_hatch": "青铜输出总成仓",
+  "block.modern_industrialization.highly_advanced_item_fluid_input_hatch": "精英输入总成仓",
+  "block.modern_industrialization.highly_advanced_item_fluid_output_hatch": "精英输出总成仓",
+  "block.modern_industrialization.steel_item_fluid_input_hatch": "钢输入总成仓",
+  "block.modern_industrialization.steel_item_fluid_output_hatch": "钢输出总成仓",
+  "block.modern_industrialization.turbo_item_fluid_input_hatch": "中级输入总成仓",
+  "block.modern_industrialization.turbo_item_fluid_output_hatch": "中级输出总成仓",
+  "fml.menu.mods.info.description.mi_item_fluid_hatch": "为现代工业化模组添加同时支持物品和流体的总成仓。 \\n支持 KubeJS.",
+  "mod.mi_item_fluid_hatch": "现代工业化物品流体总成仓"
+}
